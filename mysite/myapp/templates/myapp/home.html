@@ -1,0 +1,139 @@
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>My First Django Page</title>
+</head>
+<body>
+<h1>Welcome to My First Django Template!</h1>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Fancy Homepage</title>
+  <style>
+    /* Global reset & base setup */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      font: 400 16px/1.5 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #74ebd5, #acb6e5);
+      color: #333;
+    }
+    nav { background: #444; text-align: center; }
+    nav a {
+      display: inline-block;
+      color: #fff;
+      padding: 14px 20px;
+      text-decoration: none;
+      position: relative;
+    }
+    nav a::after {
+      content: '';
+      position: absolute;
+      left: 50%;
+      bottom: 4px;
+      height: 2px;
+      width: 0;
+      background: #fff;
+      pointer-events: none;
+      transition: width .3s ease, left .3s ease;
+    }
+    nav a:hover::after, nav a:focus::after {
+      width: 100%;
+      left: 0;
+    }
+    header {
+      text-align: center;
+      padding: 3rem 1rem 1rem;
+    }
+    header h1 { font-size: clamp(2rem, 6vw, 3.5rem); color: white; }
+    /* Hero section */
+    .hero {
+      flex: 1 0 auto;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 4rem 1rem;
+      background: url('hero.jpg') center/cover no-repeat fixed;
+      color: #fff;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.4);
+    }
+    .hero-content {
+      position: relative;
+      max-width: 700px;
+      z-index: 1;
+    }
+    .hero-content h2 { font-size: clamp(1.8rem, 5vw, 2.5rem); margin-bottom: .5em; }
+    .cta { display: inline-block; margin-top: 1em; padding: .8rem 2rem; border-radius: 999px; background: #fff; color: #333; font-weight: 600; text-decoration: none; transition: background .3s; }
+    .cta:hover { background: #f0f0f0; }
+    main {
+      flex: 1 0 auto;
+      padding: 3rem 1rem;
+      text-align: center;
+      max-width: 800px;
+      width: 100%;
+      margin: 0 auto;
+    }
+    footer {
+      margin-top: auto;
+      background: #2d2d2d;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      font-size: .9rem;
+    }
+    @media(max-width:600px){
+      header h1 { font-size: 2rem; }
+      .hero-content h2 { font-size: 1.8rem; }
+      nav a { padding: 12px 14px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <h1>My Fancy Site</h1>
+  </header>
+
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <h2>Crafting Digital Experiences That Shine</h2>
+      <a href="#contact" class="cta">Get in Touch</a>
+    </div>
+  </section>
+
+  <main id="about">
+    <h2>About Us</h2>
+    <p>We build fast, modern, and beautiful websites that are responsive and user‑friendly.</p>
+  </main>
+
+  <footer id="contact">
+    <p>Contact us at contact@example.com<br>&copy; 2025 My Site. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
+
+
